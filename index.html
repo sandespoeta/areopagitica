@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="x-apple-disable-message-reformatting">
-<meta name="color-scheme" content="light dark">
-<meta name="supported-color-schemes" content="light dark">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
 <title>Areopagítica — nova edição de Anderson C. Sandes</title>
 <meta name="description" content="Areopagítica, de John Milton — adaptação, edição e organização de Anderson C. Sandes. A defesa mais influente da liberdade de imprensa, agora ao alcance do leitor de hoje.">
 <meta property="og:type" content="website">
@@ -42,14 +42,8 @@
     .plate{padding:6px!important;}
   }
 
-  /* Modo escuro */
-  @media (prefers-color-scheme: dark){
-    .bg-page{background:#0f0b08!important;}
-    .bg-paper{background:#171210!important;}
-    .txt-dark{color:#f2e9d6!important;}
-    .txt-muted{color:#c9bda6!important;}
-    .rule{background:#4a3a26!important;}
-  }
+  /* Sempre claro: nao segue o modo escuro do sistema/navegador */
+  html{color-scheme:light;}
 </style>
 </head>
 
